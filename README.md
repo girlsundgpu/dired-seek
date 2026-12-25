@@ -1,2 +1,2 @@
-# dired-seek
+# Dired-seek
 depth search at emacs buffer! 
